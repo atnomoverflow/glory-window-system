@@ -2,6 +2,9 @@
 
 A modern C++ windowing library with native Wayland support for creating and managing application windows on Linux desktop environments.
 
+![screenshot](assets/example.png)
+
+
 ## Features
 
 - **Native Wayland Support**: Direct integration with Wayland compositor protocol
