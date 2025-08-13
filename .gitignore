@@ -1,0 +1,8 @@
+.todo
+compler_commands.json
+Makefile
+*.make 
+bin
+bin-int
+.cache
+.vscode/*
